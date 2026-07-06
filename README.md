@@ -2,11 +2,11 @@
 
 Sou graduado em **Análise e Desenvolvimento de Sistemas** pela UniCesumar. Atualmente, dedico meus estudos ao desenvolvimento **Backend** utilizando o ecossistema **Java**, com forte foco em **Programação Orientada a Objetos (POO)** e escrita de código limpo (*Clean Code*).
 
-Possuo uma base sólida em conceitos estruturais e estou ativamente aprimorando minhas compotências técnicas para ingressar no mercado de tecnologia.
+Possuo uma base sólida em conceitos estruturais e estou ativamente aprimorando minhas competências técnicas para ingressar no mercado de tecnologia.
 
 ---
 
-### 🛠️ Comptetências e Tecnologias
+### 🛠️ Competências e Tecnologias
 
 * **Linguagens:** Java (Foco em POO)
 * **Banco de Dados:** Conhecimentos em MySQL
